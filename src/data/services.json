@@ -83,15 +83,15 @@
     "id": "rescue-upgrade",
     "num": "06",
     "icon": "wrench",
-    "title": { "ar": "تحليل المتطلبات وإنقاذ الأنظمة القائمة", "en": "Requirements & Legacy System Rescue" },
+    "title": { "ar": "إدارة المشاريع التقنية وإنقاذ الأنظمة القائمة", "en": "Technical Project Management & System Rescue" },
     "description": {
-      "ar": "تشخيص الأسباب الجذرية للأعطال المتقطعة والترقيات المحفوفة بالمخاطر في أنظمة PHP / HTML / JS / MySQL / Flutter.",
-      "en": "Root-cause debugging and safe upgrades for existing PHP, HTML/JS, MySQL, Laravel, and Flutter codebases."
+      "ar": "قيادة التخطيط والنطاق والسبرنتات والمخاطر، وتشخيص الأسباب الجذرية للأعطال والترقيات في أنظمة PHP / HTML / JS / MySQL / Flutter.",
+      "en": "Leading scope, sprints, and risk tracking alongside root-cause debugging and safe upgrades for PHP, HTML/JS, MySQL, Laravel, and Flutter systems."
     },
     "deliverables": [
-      { "ar": "ترحيل قواعد بيانات آمن مع نسخ احتياطي", "en": "Safe DB migrations with backups" },
-      { "ar": "إصلاح حالات التزامن والتكرار", "en": "Concurrency & duplicate-action fixes" },
-      { "ar": "وثائق UML ومخططات قرار معماري", "en": "UML diagrams & architecture decisions" }
+      { "ar": "خطة تنفيذ ومراحل واضحة ومخططات UML/ERD", "en": "Clear roadmap, milestones & UML/ERD specs" },
+      { "ar": "ترحيل قواعد بيانات آمن وإصلاح حالات التزامن", "en": "Safe DB migrations & concurrency fixes" },
+      { "ar": "متابعة جودة التسليم وتوثيق تشغيلي مختصر", "en": "Delivery QA tracking & concise handover docs" }
     ],
     "typicalScope": { "ar": "استقرار دون فقد بيانات", "en": "Zero-data-loss stability" }
   }

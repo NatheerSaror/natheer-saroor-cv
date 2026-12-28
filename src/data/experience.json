@@ -3,8 +3,8 @@
     {
       "id": "tech-lead-freelance",
       "role": {
-        "ar": "قائد فريق تطوير ومهندس برمجيات (عمل حر ومشاريع)",
-        "en": "Software Engineer & Tech Lead (Freelance & Project-Based)"
+        "ar": "مدير مشاريع تقنية ومطوّر برمجيات (عمل حر ومشاريع)",
+        "en": "Technical Project Manager & Software Developer (Freelance)"
       },
       "org": {
         "ar": "مستقل / قيادة فريق تطوير تقني صغير — عن بُعد",
@@ -32,7 +32,7 @@
           "en": "Managing milestones via Git workflows, OpenAPI specs, and clear sprint-based handover documentation."
         }
       ],
-      "tags": ["Flutter", "Laravel", "React", "TypeScript", "PostgreSQL", "RBAC", "Tech Lead"]
+      "tags": ["Technical PM", "Flutter", "Laravel", "React", "TypeScript", "PostgreSQL", "RBAC"]
     },
     {
       "id": "qa-uiux-lead",

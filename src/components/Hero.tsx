@@ -70,9 +70,9 @@ export function Hero({ profile, lang }: HeroProps) {
               className="mt-3 text-xs font-semibold tracking-wide sm:text-sm"
               style={{ color: 'var(--gold)' }}
             >
-              <span className="ltr-isolate font-mono-tech inline-block max-w-full text-start">
+              <span className="ltr-isolate font-mono-tech inline-block max-w-full">
                 {lang === 'ar'
-                  ? `NATHEER SAROOR — ${profile.title.en.toUpperCase()}`
+                  ? 'NATHEER SAROOR · DEVELOPER & TECHNICAL PM'
                   : profile.roleLine.en}
               </span>
             </p>

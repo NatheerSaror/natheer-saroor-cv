@@ -5,12 +5,12 @@
   },
   "monogram": "ن",
   "title": {
-    "ar": "مهندس برمجيات وقائد فني",
-    "en": "Software Engineer & Tech Lead"
+    "ar": "مهندس برمجيات ومطوّر · مدير مشاريع تقنية",
+    "en": "Software Engineer, Developer & Technical Project Manager"
   },
   "roleLine": {
-    "ar": "Full-Stack Systems · Flutter · Laravel · React · RBAC · QA & UI/UX",
-    "en": "Full-Stack Systems · Flutter · Laravel · React · RBAC · QA & UI/UX"
+    "ar": "Full-Stack Systems · Flutter · Laravel · React · RBAC · Technical PM · QA & UI/UX",
+    "en": "Full-Stack Systems · Flutter · Laravel · React · RBAC · Technical PM · QA & UI/UX"
   },
   "year": "2026",
   "availability": {
@@ -41,7 +41,7 @@
   "heroMeta": [
     {
       "label": { "ar": "الدور", "en": "Role" },
-      "value": { "ar": "مهندس برمجيات وقائد فني", "en": "Software Engineer & Tech Lead" }
+      "value": { "ar": "مهندس برمجيات ومطوّر · مدير مشاريع تقنية", "en": "Developer & Technical Project Manager" }
     },
     {
       "label": { "ar": "الخبرة", "en": "Experience" },
@@ -90,15 +90,16 @@
   "about": {
     "paragraphs": [
       {
-        "ar": "مهندس برمجيات وقائد فني بخبرة عملية تتجاوز 4 سنوات مبنية على مشاريع حقيقية، أقود فريقاً تقنياً صغيراً متعدد التخصصات يجمع بين تطوير تطبيقات الجوال والويب، تصميم UI/UX وهوية العلامة، ومراجعة الكود واختبار الجودة.",
-        "en": "I'm a Software Engineer and Tech Lead with 4+ years of hands-on, project-based experience leading a small multidisciplinary team spanning mobile and web engineering, UI/UX and brand design, code auditing, and automated QA."
+        "ar": "مهندس برمجيات ومطوّر ومدير مشاريع تقنية بخبرة عملية تتجاوز 4 سنوات مبنية على مشاريع حقيقية، أقود فريقاً تقنياً صغيراً متعدد التخصصات يجمع بين تخطيط المشاريع وإدارتها، تطوير تطبيقات الجوال والويب، تصميم UI/UX وهوية العلامة، ومراجعة الكود واختبار الجودة.",
+        "en": "I'm a Software Engineer, Developer, and Technical Project Manager with 4+ years of hands-on, project-based experience leading a small multidisciplinary team across project planning and delivery, mobile and web engineering, UI/UX and brand design, code auditing, and automated QA."
       },
       {
-        "ar": "أركز على بناء أنظمة رقمية متكاملة جاهزة للإنتاج تربط بين تطبيقات المستخدم النهائي ولوحات إدارة متعددة الأدوار بصلاحيات مخصّصة (RBAC) وتسجيل دخول موحّد (SSO)، مدعومة بواجهات REST موثّقة بـ OpenAPI وقواعد بيانات علائقية موثوقة. وأنفّذ أيضاً مهام التدقيق قبل الإطلاق (QA والأمان والسيو التقني وCore Web Vitals) وترقية الأنظمة القائمة — مع تسليم برمجيات عربية RTL وإنجليزية واضحة وسهلة الصيانة.",
-        "en": "I specialize in complete, production-ready digital systems that pair end-user apps with multi-role admin dashboards (custom RBAC & SSO), backed by OpenAPI-documented REST APIs and resilient relational databases. I also handle pre-launch QA, security, and technical SEO/Core Web Vitals audits as well as legacy system upgrades — delivering maintainable Arabic RTL and English software."
+        "ar": "أركز على بناء أنظمة رقمية متكاملة جاهزة للإنتاج تربط بين تطبيقات المستخدم النهائي ولوحات إدارة متعددة الأدوار بصلاحيات مخصّصة (RBAC) وتسجيل دخول موحّد (SSO)، مدعومة بواجهات REST موثّقة بـ OpenAPI وقواعد بيانات علائقية موثوقة. وأنفّذ أيضاً مهام إدارة المشاريع التقنية (تحليل النطاق والمخاطر والسبرنتات)، والتدقيق قبل الإطلاق (QA والأمان والسيو التقني وCore Web Vitals)، وترقية الأنظمة القائمة — مع تسليم برمجيات عربية RTL وإنجليزية واضحة وسهلة الصيانة.",
+        "en": "I specialize in complete, production-ready digital systems that pair end-user apps with multi-role admin dashboards (custom RBAC & SSO), backed by OpenAPI-documented REST APIs and resilient relational databases. I also handle technical project management (scope, sprint planning, risk tracking), pre-launch QA, security, and technical SEO/Core Web Vitals audits, and legacy system upgrades — delivering maintainable Arabic RTL and English software."
       }
     ],
     "focusAreas": [
+      { "ar": "إدارة المشاريع التقنية: تحليل النطاق، السبرنتات، المخاطر، والتسليم", "en": "Technical Project Management: Scope, Sprints, Risk & Delivery" },
       { "ar": "أنظمة متكاملة: تطبيق + لوحة إدارة + RBAC", "en": "Integrated Systems: App + Admin Panel + RBAC" },
       { "ar": "باك-إند معاملاتي وواجهات REST موثّقة", "en": "Transactional Backends & Documented REST APIs" },
       { "ar": "اختبار آلي وتحليل ساكن وتدقيق أمان وسيو", "en": "Automated Testing, Security & Technical SEO Audits" },
@@ -173,7 +174,7 @@
     }
   ],
   "engagementScope": {
-    "ar": "متاح للعمل عن بُعد (مشاريع مستقلة أو دوام جزئي)، بناء المنتجات الكاملة وMVP، ترقية الأنظمة القائمة، حزم UI/UX والهوية البصرية، تدقيق الكود والأمان والسيو، واختبار ما قبل الإطلاق — كقائد فردي أو بدعم فريق تقني صغير حسب حجم المشروع.",
-    "en": "Available for remote engineering (freelance or part-time), full-cycle product builds, MVP delivery, existing-system upgrades, UI/UX & branding packages, code/security/SEO audits, and pre-launch QA — individually or with a small delivery team based on scope."
+    "ar": "متاح للعمل عن بُعد (مشاريع مستقلة أو دوام جزئي)، إدارة المشاريع التقنية وخطط الإطلاق، بناء المنتجات الكاملة وMVP، ترقية الأنظمة القائمة، حزم UI/UX والهوية البصرية، تدقيق الكود والأمان والسيو، واختبار ما قبل الإطلاق — كقائد فردي أو بدعم فريق تقني صغير حسب حجم المشروع.",
+    "en": "Available for remote engineering (freelance or part-time), technical project management & release planning, full-cycle product builds, MVP delivery, existing-system upgrades, UI/UX & branding packages, code/security/SEO audits, and pre-launch QA — individually or with a small delivery team based on scope."
   }
 }
