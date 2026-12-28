@@ -104,7 +104,7 @@ export function PortfolioSection({ projects, lang, onSelectProject }: PortfolioS
                   <img
                     src={project.cover}
                     alt={project.title[lang]}
-                    loading="lazy"
+                    loading={project.featured ? 'eager' : 'lazy'}
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                   />
