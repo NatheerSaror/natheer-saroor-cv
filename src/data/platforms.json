@@ -19,10 +19,10 @@
     "status": "active",
     "badge": { "ar": "8 أعمال في المعرض", "en": "8 Live Portfolio Works" },
     "summary": {
-      "ar": "تنفيذ المشاريع البرمجية العربية الكاملة وتقارير الفحص والتصميم.",
-      "en": "Arabic freelance projects covering full builds, audits & UI/UX."
+      "ar": "@NtheerSaroor — تنفيذ المشاريع البرمجية العربية الكاملة وتقارير الفحص والتصميم.",
+      "en": "@NtheerSaroor — Arabic freelance projects covering full builds, audits & UI/UX."
     },
-    "url": "",
+    "url": "https://mostaql.com/u/NtheerSaroor",
     "accent": "#2386C8"
   },
   {
@@ -32,10 +32,10 @@
     "status": "active",
     "badge": { "ar": "موثّق · 8 أعمال · 7 خدمات", "en": "Verified · 8 Works · 7 Services" },
     "summary": {
-      "ar": "حساب موثّق الهوية مع 7 خدمات جاهزة ومعرض أعمال مكتمل.",
-      "en": "ID-verified account with 7 published services and 8 portfolio items."
+      "ar": "@EngNatheer — حساب موثّق الهوية مع 7 خدمات جاهزة ومعرض أعمال مكتمل.",
+      "en": "@EngNatheer — ID-verified account with 7 published services and 8 portfolio items."
     },
-    "url": "",
+    "url": "https://nafezly.com/u/EngNatheer",
     "accent": "#0D9488"
   },
   {
@@ -107,13 +107,13 @@
     "id": "github",
     "name": "GitHub",
     "nameAr": "قيت هب",
-    "status": "ready",
-    "badge": { "ar": "أضف الرابط بعد الرفع", "en": "Add URL After Push" },
+    "status": "active",
+    "badge": { "ar": "حساب مفعّل · مصدر الموقع", "en": "Active · CV Source" },
     "summary": {
-      "ar": "مستودعات مفتوحة ومصدر هذا الموقع القابل للتحديث عبر Git.",
-      "en": "Source code & live data-driven repository for this CV site."
+      "ar": "@NatheerSaror — مستودعات الكود ومصدر موقع السيرة الذاتية القابل للتحديث عبر Git.",
+      "en": "@NatheerSaror — Repositories & live data-driven source for this CV site."
     },
-    "url": "",
+    "url": "https://github.com/NatheerSaror",
     "accent": "#1E293B"
   }
 ]
