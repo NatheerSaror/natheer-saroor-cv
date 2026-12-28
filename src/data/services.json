@@ -1,0 +1,98 @@
+[
+  {
+    "id": "full-systems",
+    "num": "01",
+    "icon": "layers",
+    "title": { "ar": "بناء الأنظمة المتكاملة وMVP", "en": "Full-Stack Systems & MVPs" },
+    "description": {
+      "ar": "تطبيق جوال أو موقع ويب متكامل مربوط بلوحة إدارة متعددة الأدوار وصلاحيات RBAC وقاعدة بيانات موثوقة.",
+      "en": "Complete mobile app or web portal linked to a multi-role admin panel, custom RBAC, and reliable relational DB."
+    },
+    "deliverables": [
+      { "ar": "تحليل متطلبات ومخطط ERD/API", "en": "Requirements & ERD/API blueprint" },
+      { "ar": "تطبيق Flutter + لوحة React / Laravel", "en": "Flutter app + React/Laravel dashboard" },
+      { "ar": "توثيق تشغيلي وكود نظيف مُختبر", "en": "Tested source code & handover docs" }
+    ],
+    "typicalScope": { "ar": "مراحل واضحة حسب الحجم", "en": "Milestone-based delivery" }
+  },
+  {
+    "id": "mobile-web",
+    "num": "02",
+    "icon": "code",
+    "title": { "ar": "تطوير تطبيقات Flutter وواجهات API", "en": "Flutter Apps & REST APIs" },
+    "description": {
+      "ar": "تطوير ميزات جديدة أو إصلاح مشاكل أو ربط واجهات Laravel/React/Node.js مع دعم كامل للعربية RTL والعمل دون إنترنت.",
+      "en": "New features, bug fixes, offline-first SQLite modules, and documented Laravel/React/Node.js REST APIs with full RTL."
+    },
+    "deliverables": [
+      { "ar": "شاشات متجاوبة وثيم فاتح/غامق", "en": "Responsive RTL/LTR & dark/light UI" },
+      { "ar": "واجهات API موثّقة بـ OpenAPI/Swagger", "en": "OpenAPI/Swagger-documented endpoints" },
+      { "ar": "اختبارات وحدة وتكامل للوظائف الحرجة", "en": "Unit & integration tests on critical flows" }
+    ],
+    "typicalScope": { "ar": "تنفيذ سريع ومحدد النطاق", "en": "Focused, fixed-scope sprints" }
+  },
+  {
+    "id": "qa-security",
+    "num": "03",
+    "icon": "shield",
+    "title": { "ar": "فحص الجودة والأمان وتدقيق الكود", "en": "QA Testing, Security & Code Audit" },
+    "description": {
+      "ar": "مراجعة شاملة قبل الإطلاق لكشف أخطاء الصلاحيات والتزامن والأداء وتسريب الأسرار قبل وصول المستخدمين.",
+      "en": "Pre-launch audits catching RBAC leaks, concurrency bugs, exposed secrets, and RTL defects before users hit production."
+    },
+    "deliverables": [
+      { "ar": "تقرير PDF تنفيذي مرتّب (P0 → P3)", "en": "Executive PDF report (P0–P3)" },
+      { "ar": "سجل متابعة CSV/Excel مع خطوات إعادة الإنتاج", "en": "CSV/Excel tracker with repro steps" },
+      { "ar": "توصيات إصلاح وإعادة اختبار للتحقق", "en": "Fix guidance & verification re-test" }
+    ],
+    "typicalScope": { "ar": "تقرير موثّق بالأدلة", "en": "Evidence-backed audit pack" }
+  },
+  {
+    "id": "seo-speed",
+    "num": "04",
+    "icon": "gauge",
+    "title": { "ar": "تدقيق السيو التقني وسرعة الجوال", "en": "Technical SEO & Core Web Vitals" },
+    "description": {
+      "ar": "فحص الفهرسة والخرائط ومؤشرات CLS/LCP/INP والبيانات المنظمة وإمكانية الوصول على WordPress وBlogger والمواقع المخصّصة.",
+      "en": "Auditing indexing, sitemaps, CLS/LCP/INP, Schema.org, and WCAG accessibility on WordPress, Blogger, and custom sites."
+    },
+    "deliverables": [
+      { "ar": "تشخيص Lighthouse Mobile وDevTools Trace", "en": "Lighthouse & DevTools trace diagnosis" },
+      { "ar": "مراجعة robots.txt وSchema وOG tags", "en": "Robots, Schema & OG meta review" },
+      { "ar": "خطة معالجة بالأولوية وقياس قبل/بعد", "en": "Prioritized fixes & before/after check" }
+    ],
+    "typicalScope": { "ar": "نتائج قابلة للقياس", "en": "Measurable performance gains" }
+  },
+  {
+    "id": "uiux-brand",
+    "num": "05",
+    "icon": "palette",
+    "title": { "ar": "تصميم UI/UX (Figma) والهوية والشعار", "en": "UI/UX (Figma) & Brand Identity" },
+    "description": {
+      "ar": "شعارات هندسية نظيفة وأنظمة تصميم كاملة في Figma قابلة للتسليم مباشرة إلى التطوير دون فجوات بصرية.",
+      "en": "Minimal geometric logos and developer-ready Figma design systems built directly for smooth Flutter and React handoff."
+    },
+    "deliverables": [
+      { "ar": "مكتبة مكوّنات Figma ومتغيرات ألوان وخطوط", "en": "Figma component library & design tokens" },
+      { "ar": "شاشات جوال ولوحات تحكم عربية RTL", "en": "Arabic RTL mobile & dashboard flows" },
+      { "ar": "شعار هندسي بصيغ SVG/PNG ودليل استخدام", "en": "Geometric logo (SVG/PNG) & mini-guide" }
+    ],
+    "typicalScope": { "ar": "تسليم جاهز للبرمجة", "en": "Ready-to-code handoff" }
+  },
+  {
+    "id": "rescue-upgrade",
+    "num": "06",
+    "icon": "wrench",
+    "title": { "ar": "تحليل المتطلبات وإنقاذ الأنظمة القائمة", "en": "Requirements & Legacy System Rescue" },
+    "description": {
+      "ar": "تشخيص الأسباب الجذرية للأعطال المتقطعة والترقيات المحفوفة بالمخاطر في أنظمة PHP / HTML / JS / MySQL / Flutter.",
+      "en": "Root-cause debugging and safe upgrades for existing PHP, HTML/JS, MySQL, Laravel, and Flutter codebases."
+    },
+    "deliverables": [
+      { "ar": "ترحيل قواعد بيانات آمن مع نسخ احتياطي", "en": "Safe DB migrations with backups" },
+      { "ar": "إصلاح حالات التزامن والتكرار", "en": "Concurrency & duplicate-action fixes" },
+      { "ar": "وثائق UML ومخططات قرار معماري", "en": "UML diagrams & architecture decisions" }
+    ],
+    "typicalScope": { "ar": "استقرار دون فقد بيانات", "en": "Zero-data-loss stability" }
+  }
+]

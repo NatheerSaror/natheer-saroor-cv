@@ -1,0 +1,506 @@
+[
+  {
+    "id": "tamkeen",
+    "num": "01",
+    "category": "fullstack",
+    "featured": true,
+    "typeBadge": { "ar": "نظام متكامل (Monorepo)", "en": "Full-Stack Monorepo" },
+    "title": {
+      "ar": "Tamkeen — منصة تعليم وتمكين أكاديمي",
+      "en": "Tamkeen — Academic Education & Empowerment Platform"
+    },
+    "shortDesc": {
+      "ar": "منصة موحّدة تربط تطبيق المستفيدين على الجوال بلوحة إدارة ويب متعددة الأدوار وباك-إند Laravel بصلاحيات RBAC وSSO.",
+      "en": "Unified monorepo linking a Flutter beneficiary app with a multi-role React 19 admin dashboard and Laravel 13 API with RBAC & SSO."
+    },
+    "cover": "./assets/portfolio/tamkeen-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/tamkeen-cover.jpg",
+        "caption": { "ar": "واجهات تطبيق المستفيدين في منصة Tamkeen", "en": "Tamkeen beneficiary mobile app showcase" }
+      }
+    ],
+    "problem": {
+      "ar": "متابعة الطلاب أكاديمياً والطلبات الخدمية والمنح عبر الملفات الورقية والرسائل المبعثرة تجعل معرفة حالة كل طالب والتحقق من مستنداته ومراقبة الميزانية عملية بطيئة وعرضة للأخطاء.",
+      "en": "Tracking student academics, scholarships, and service requests across spreadsheets and scattered chats slows document verification, budget visibility, and status updates."
+    },
+    "solution": {
+      "ar": "بناء مستودع موحّد (Monorepo) يفصل ثلاث طبقات مترابطة: تطبيق Flutter عربي RTL للمستفيدين، لوحة إدارة React 19 + TypeScript بمؤشرات الأداء وسجل التدقيق، وباك-إند Laravel 13 + Sanctum + PostgreSQL بصلاحيات RBAC معزولة ودخول موحّد SSO.",
+      "en": "Architected a 3-layer monorepo: an Arabic RTL Flutter beneficiary app, a React 19 + TypeScript admin portal with KPIs and audit logs, and a Laravel 13 + Sanctum + PostgreSQL API with isolated RBAC and SSO code exchange."
+    },
+    "highlights": [
+      {
+        "ar": "تطبيق Flutter متعدد المنصات (Android / iOS / Windows / Web) لرفع الوثائق وتتبع حالة الطلبات والإشعارات.",
+        "en": "Cross-platform Flutter app (Android, iOS, Windows, Web) for document uploads, request tracking, and notifications."
+      },
+      {
+        "ar": "صلاحيات RBAC دقيقة (مستفيد، مشرف، مدير، مدير نظام) وسجل تدقيق تاريخي لتغيّر الحالات.",
+        "en": "Granular RBAC roles (beneficiary, supervisor, manager, system admin) with full audit trails."
+      },
+      {
+        "ar": "نموذج توصية أكاديمية قائم على القواعد يحدد المواد الضعيفة ويربطها بالمقررات المناسبة، مع اختبارات Feature بـ PHPUnit 12.",
+        "en": "Rule-based academic recommendation engine mapping weak subjects to targeted courses, verified with PHPUnit 12 feature tests."
+      }
+    ],
+    "impact": {
+      "ar": "توحيد إدارة الطلبات والمستندات والصلاحيات ضمن منظومة واحدة قابلة للتدقيق والتوسع، مترجمة من قصص المستخدم ومخططات UML على شكل سبرنتات.",
+      "en": "Unified requests, documents, and access control into one auditable, sprint-delivered platform grounded in UML diagrams and user stories."
+    },
+    "stack": ["Flutter", "Dart", "React 19", "TypeScript", "Vite", "Laravel 13", "PostgreSQL", "Supabase", "RBAC", "SSO", "PHPUnit 12"],
+    "year": "2026",
+    "metrics": [
+      { "label": { "ar": "طبقات النظام", "en": "Architecture Layers" }, "value": "3 Layers" },
+      { "label": { "ar": "أدوار الصلاحيات", "en": "RBAC Roles" }, "value": "4 Roles" },
+      { "label": { "ar": "إدارة المشروع", "en": "Delivery" }, "value": "Agile Sprints" }
+    ]
+  },
+  {
+    "id": "farm-manager",
+    "num": "02",
+    "category": "mobile",
+    "featured": true,
+    "typeBadge": { "ar": "تطبيق Flutter دون إنترنت", "en": "Offline-First Flutter App" },
+    "title": {
+      "ar": "Farm Manager — إدارة المزارع والحسابات متعددة العملات",
+      "en": "Farm Manager — Offline-First Operations & Multi-Currency App"
+    },
+    "shortDesc": {
+      "ar": "تطبيق عربي RTL يعمل بالكامل بدون إنترنت لإدارة العمليات، أنصبة الشركاء، رواتب العمال، والمخزون بـ 3 عملات ونسخ احتياطي مشفّر.",
+      "en": "Arabic RTL offline-first SQLite app tracking partner splits, payroll, inventory, 3 currencies, encrypted backups, and PDF/CSV reports."
+    },
+    "cover": "./assets/portfolio/farm-manager-cover-ar.png",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/farm-manager-cover-ar.png",
+        "caption": { "ar": "واجهات مدير المزرعة — الإصدار 3.4.6", "en": "Farm Manager Arabic RTL app — v3.4.6" }
+      }
+    ],
+    "problem": {
+      "ar": "كثير من أصحاب المزارع يعملون في مناطق يضعف فيها الاتصال بالإنترنت ويعتمدون على دفاتر ورقية لمتابعة المصاريف وأنصبة الشركاء والرواتب، مما يسبب أخطاء حسابية وتأخراً في التصفية.",
+      "en": "Farm owners in low-connectivity areas rely on paper ledgers for expenses, partner shares, and payroll, leading to calculation errors and slow seasonal settlements."
+    },
+    "solution": {
+      "ar": "تطوير تطبيق Flutter محلي أولاً (Offline-First) مع قاعدة بيانات SQLite مرقّمة بمسار ترحيل موثّق (v21 → v22)، ودعم 3 عملات (YER / SAR / USD) مع أسعار الصرف التاريخية، ونسخ احتياطي مشفّر قابل للاستعادة والتحقق.",
+      "en": "Engineered a local-first Flutter/SQLite system with a logged migration path (v21 → v22), 3 currencies (YER/SAR/USD) with historical FX rates, and checksummed encrypted backups."
+    },
+    "highlights": [
+      {
+        "ar": "حساب أنصبة الشركاء بـ 4 نماذج شراكة مختلفة مع معالجة العجز والمديونية، ومسير رواتب العمال والمخزون والتنبيهات.",
+        "en": "4 partnership profit-split models handling deficits and debts, plus worker payroll, inventory, and low-stock alerts."
+      },
+      {
+        "ar": "تصدير تقارير PDF عربية برسوم بيانية وتصدير CSV/Excel سريع للبيانات الكثيفة، مع قفل بالبصمة وإشعارات مجدولة.",
+        "en": "Arabic PDF reports with charts, high-volume CSV/Excel exports, biometric lock, and scheduled notifications."
+      },
+      {
+        "ar": "141 اختباراً آلياً ناجحاً ضمن حزمة Suite وتحليل ساكن نظيف (0 أخطاء، 0 تحذيرات) قبل إصدار v3.4.6.",
+        "en": "141 passing automated tests across the suite and clean static analysis (0 errors, 0 warnings) prior to v3.4.6."
+      }
+    ],
+    "impact": {
+      "ar": "استبدال الدفاتر الورقية بسجل مالي وتشغيلي موثوق يعمل دون إنترنت ويحمي بيانات المستخدم عبر ترقيات آمنة.",
+      "en": "Replaced paper bookkeeping with a dependable offline financial system that preserves user data across releases."
+    },
+    "stack": ["Flutter", "Dart", "SQLite", "Provider", "fl_chart", "PDF / CSV", "Biometric Auth", "Offline-First"],
+    "year": "2025–2026",
+    "metrics": [
+      { "label": { "ar": "اختبارات آلية ناجحة", "en": "Automated Tests" }, "value": "141" },
+      { "label": { "ar": "التحليل الساكن", "en": "Static Analysis" }, "value": "0 / 0" },
+      { "label": { "ar": "ترحيل قاعدة البيانات", "en": "DB Migration" }, "value": "v21 → v22" }
+    ]
+  },
+  {
+    "id": "blue-ledger",
+    "num": "03",
+    "category": "mobile",
+    "featured": true,
+    "typeBadge": { "ar": "تطبيق محاسبي عربي", "en": "Arabic Accounting App" },
+    "title": {
+      "ar": "Blue Ledger — تطبيق المدير المحاسبي",
+      "en": "Blue Ledger — Local-First Arabic Accounting App"
+    },
+    "shortDesc": {
+      "ar": "تطبيق محاسبي عربي هادئ وسريع لمتابعة الإيرادات والمصروفات والمستحقات دون اشتراكات سحابية، بثيم فاتح وليلي وقفل حيوي.",
+      "en": "Fast offline-first Arabic debit/credit accounting app with light/dark themes, cashflow charts, biometric/PIN lock, and PDF exports."
+    },
+    "cover": "./assets/portfolio/blue-ledger-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/blue-ledger-cover.jpg",
+        "caption": { "ar": "لوحة Blue Ledger بالوضعين الفاتح والليلي", "en": "Blue Ledger light & dark dashboard views" }
+      }
+    ],
+    "problem": {
+      "ar": "أصحاب المشاريع الصغيرة والأفراد يحتاجون أداة محاسبية عربية بسيطة ومحمية لمتابعة التدفق المالي اليومي دون الاعتماد على الإنترنت أو الاشتراكات الشهرية.",
+      "en": "Small business owners and individuals need a fast, private Arabic accounting app without recurring SaaS fees or constant connectivity."
+    },
+    "solution": {
+      "ar": "تصميم وتنفيذ تطبيق Flutter بواجهة زرقاء محاسبية متوازنة تدعم الوضعين الفاتح والغامق، مع لوحة ملخص ورسوم بيانية للتدفق النقدي، وتقارير PDF عربية جاهزة للمشاركة، وقفل بالبصمة ورمز PIN.",
+      "en": "Built a balanced Flutter/SQLite app with full light/dark themes, cashflow trend charts, Arabic PDF exports, reminders, and biometric + PIN protection."
+    },
+    "highlights": [
+      {
+        "ar": "تسجيل المعاملات (مدين/دائن) بوضوح بصري يميّز المبالغ الإيجابية والمستحقات والتنبيهات.",
+        "en": "Clear debit/credit transaction tracking distinguishing inflows, dues, and alerts."
+      },
+      {
+        "ar": "دعم عملات متعددة (الريال اليمني أساساً مع SAR/USD) ونسخ احتياطي محلي موثوق.",
+        "en": "Multi-currency support (YER base with optional SAR/USD) and reliable local backup."
+      },
+      {
+        "ar": "حماية البيانات المالية محلياً بقفل حيوي ورمز PIN مشفّر مع تذكيرات مواعيد مالية.",
+        "en": "Local financial privacy via biometric/PIN lock and scheduled payment reminders."
+      }
+    ],
+    "impact": {
+      "ar": "تجربة محاسبية خفيفة وسريعة تحفظ الخصوصية بالكامل وتعمل بكفاءة على أجهزة Android المتنوعة.",
+      "en": "Lightweight, privacy-first accounting experience running smoothly across Android devices."
+    },
+    "stack": ["Flutter", "Dart", "SQLite", "Provider", "fl_chart", "PDF", "Local Auth"],
+    "year": "2025",
+    "metrics": [
+      { "label": { "ar": "وضع العرض", "en": "Themes" }, "value": "Light / Dark" },
+      { "label": { "ar": "العمل", "en": "Connectivity" }, "value": "100% Offline" }
+    ]
+  },
+  {
+    "id": "pmt-platform",
+    "num": "04",
+    "category": "backend",
+    "featured": false,
+    "typeBadge": { "ar": "باك-إند وREST API", "en": "Backend & REST API" },
+    "title": {
+      "ar": "PMT Platform — إدارة المهام والطلاب وواجهة REST موثّقة",
+      "en": "PMT Platform — Task & Student Management REST API"
+    },
+    "shortDesc": {
+      "ar": "باك-إند Laravel منظّم وواجهة REST API موثّقة تلقائياً بـ OpenAPI/Swagger لتسهيل التكامل مع الويب والجوال.",
+      "en": "Structured Laravel backend and OpenAPI/Swagger-documented REST API built for clean web and mobile integration."
+    },
+    "cover": "./assets/portfolio/pmt-platform-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/pmt-platform-cover.jpg",
+        "caption": { "ar": "لوحة إدارة المهام وتوثيق نقاط OpenAPI", "en": "PMT Platform task console and OpenAPI endpoints" }
+      }
+    ],
+    "problem": {
+      "ar": "الحاجة لنظام خلفية موثوق ينظّم سجلات الطلاب والتصنيفات وتوزيع المهام مع عقد API واضح وقابل للاختبار الآلي والتكامل مع واجهات متعددة.",
+      "en": "Needed a clean backend architecture to manage student records, categories, and task assignments with a testable, self-documenting API contract."
+    },
+    "solution": {
+      "ar": "بناء نظام MVC وREST API باستخدام Laravel وPHP 8.4 مع نمذجة علائقية صارمة (منع حذف التصنيفات المرتبطة بمهام)، وتوثيق OpenAPI تفاعلي تلقائي عبر Scramble، واختبارات Feature بـ PHPUnit.",
+      "en": "Built an MVC + REST system on Laravel & PHP 8.4 with relational constraints, paginated/filtered endpoints, auto-generated Scramble OpenAPI docs, and PHPUnit feature tests."
+    },
+    "highlights": [
+      {
+        "ar": "تصفية وترقيم (Pagination) وطبقات تحقق نظيفة لنقاط النهاية.",
+        "en": "Filtered, paginated endpoints with strict request validation layers."
+      },
+      {
+        "ar": "توثيق OpenAPI/Swagger تفاعلي جاهز لفرق الويب والجوال.",
+        "en": "Interactive OpenAPI/Swagger documentation ready for frontend and mobile consumers."
+      },
+      {
+        "ar": "اختبارات آلية للتحقق من سلوك الـ API وقيود قاعدة البيانات وعقد OpenAPI.",
+        "en": "Automated feature tests covering API behavior, DB integrity, and OpenAPI schema."
+      }
+    ],
+    "impact": {
+      "ar": "تسريع تكامل الواجهات وتقليل أخطاء الربط عبر عقد API واضح ومُختبر.",
+      "en": "Reduced integration friction through a well-tested, self-documented API contract."
+    },
+    "stack": ["PHP 8.4", "Laravel", "MySQL", "SQLite", "REST API", "OpenAPI / Swagger", "Scramble", "PHPUnit"],
+    "year": "2025",
+    "metrics": [
+      { "label": { "ar": "التوثيق", "en": "Docs" }, "value": "OpenAPI" },
+      { "label": { "ar": "الاختبار", "en": "Tests" }, "value": "PHPUnit" }
+    ]
+  },
+  {
+    "id": "qa-security-audit",
+    "num": "05",
+    "category": "audit",
+    "featured": true,
+    "typeBadge": { "ar": "منهجية تدقيق مرجعية", "en": "QA & Security Showcase" },
+    "title": {
+      "ar": "تدقيق الجودة والأداء والأمان البرمجي (QA & Security Audit)",
+      "en": "QA, RBAC Security & Launch Readiness Audit Framework"
+    },
+    "shortDesc": {
+      "ar": "نموذج منهجي لتقارير تدقيق التطبيقات والمواقع: تصنيف المخاطر P0–P3، فحص الصلاحيات والأسرار، وخطوات إعادة الإنتاج والإصلاح.",
+      "en": "Reference audit framework covering functional QA, RBAC isolation, secret scanning (gitleaks/OSV), P0–P3 triage, and re-test evidence."
+    },
+    "cover": "./assets/portfolio/qa-security-audit-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/qa-security-audit-cover.jpg",
+        "caption": { "ar": "غلاف نموذج تقرير تدقيق الجودة والأمان", "en": "QA & Security Audit cover showcase" }
+      },
+      {
+        "src": "./assets/portfolio/qa-audit-checklist-board.jpg",
+        "caption": { "ar": "مصفوفة سجل الأخطاء وتصنيف الأولويات P0–P3", "en": "QA & Security bug/risk matrix (P0–P3)" }
+      }
+    ],
+    "problem": {
+      "ar": "إطلاق التطبيقات والمواقع دون اختبار منهجي للصلاحيات والتزامن والأسرار يؤدي إلى أعطال مكلفة، حجوزات مزدوجة، أو ثغرات وصول غير مصرح به.",
+      "en": "Shipping without systematic RBAC, concurrency, and secret-scanning checks leads to costly outages, double-bookings, and access-control leaks."
+    },
+    "solution": {
+      "ar": "إعداد إطار تدقيق عملي يصنّف كل ملاحظة من P0 (حرجة تمنع الإطلاق) إلى P3 (تحسينية)، ويربطها بالدليل الفني وخطوات إعادة الإنتاج ومعيار القبول وإعادة الاختبار.",
+      "en": "Structured an evidence-backed audit deliverable ranking findings P0–P3 with reproduction steps, fix guidance, acceptance criteria, and re-test verification."
+    },
+    "highlights": [
+      {
+        "ar": "فحص عزل الصلاحيات والأدوار (Auth / RBAC / RLS) لمنع الوصول الأفقي والرأسي غير المصرح.",
+        "en": "Auth/RBAC/RLS authorization isolation checks against horizontal and vertical privilege escalation."
+      },
+      {
+        "ar": "فحص الأسرار والاعتماديات عبر gitleaks وosv-scanner مع حالات التزامن ومنع التكرار.",
+        "en": "Secret & dependency hygiene (gitleaks, osv-scanner) plus concurrency/idempotency validation."
+      },
+      {
+        "ar": "حزمة تسليم واضحة: تقرير PDF تنفيذي + سجل متابعة CSV/Excel + تحقق قبل/بعد.",
+        "en": "Complete handover: executive PDF report + prioritized CSV/Excel tracker + before/after re-test."
+      }
+    ],
+    "impact": {
+      "ar": "تمكين أصحاب المشاريع وفرق التطوير من اتخاذ قرار إطلاق مبني على أدلة (Go / No-Go).",
+      "en": "Empowers founders and engineering teams to make evidence-based Go / No-Go release decisions."
+    },
+    "stack": ["QA Testing", "RBAC Audit", "gitleaks", "osv-scanner", "Playwright", "Lighthouse", "RTL Audit"],
+    "year": "2026",
+    "metrics": [
+      { "label": { "ar": "التصنيف", "en": "Severity Scale" }, "value": "P0 – P3" },
+      { "label": { "ar": "المخرجات", "en": "Deliverables" }, "value": "PDF + CSV" }
+    ]
+  },
+  {
+    "id": "seo-cwv-audit",
+    "num": "06",
+    "category": "audit",
+    "featured": false,
+    "typeBadge": { "ar": "سيو تقني وأداء", "en": "Technical SEO & Speed" },
+    "title": {
+      "ar": "تدقيق السيو التقني وسرعة الجوال (Core Web Vitals)",
+      "en": "Technical SEO & Core Web Vitals Audit Showcase"
+    },
+    "shortDesc": {
+      "ar": "منهجية عملية لفحص الفهرسة وrobots.txt والخرائط ومؤشرات CLS/LCP/INP والبيانات المنظمة Schema.org مع خطة إصلاح مرتّبة بالأولوية.",
+      "en": "Practical audit methodology inspecting indexing, sitemaps, CLS/LCP/INP, mobile image delivery, accessibility contrast, and Schema.org."
+    },
+    "cover": "./assets/portfolio/seo-audit-portfolio-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/seo-audit-portfolio-cover.jpg",
+        "caption": { "ar": "غلاف نموذج تقرير تدقيق السيو وسرعة الجوال", "en": "Technical SEO & Core Web Vitals cover" }
+      },
+      {
+        "src": "./assets/portfolio/seo-audit-report-board.jpg",
+        "caption": { "ar": "مصفوفة الأولويات ومراحل الفحص والتحقق", "en": "Prioritized SEO audit matrix & workflow" }
+      }
+    ],
+    "problem": {
+      "ar": "الاعتماد على تقارير سيو تلقائية سطحية لا يكشف أسباب ضعف الفهرسة الفعلية أو قفزات التخطيط CLS أو بطء صور الجوال على المواقع العربية.",
+      "en": "Generic automated SEO exports miss real root causes like dynamic CLS layout shifts, unannounced sitemaps, broken JSON-LD entities, and unoptimized mobile images."
+    },
+    "solution": {
+      "ar": "مسار فحص من 4 خطوات يجمع قياسات Lighthouse Mobile وChrome DevTools Trace وSearch Console، ويحوّلها إلى تقرير PDF نظيف وجدول مهام CSV مع أكواد إصلاح جاهزة وقياس قبل/بعد.",
+      "en": "A 4-stage audit combining Lighthouse Mobile, DevTools Performance Traces, and Search Console checks into an executive PDF + CSV action tracker with ready-to-apply fixes."
+    },
+    "highlights": [
+      {
+        "ar": "فحص robots.txt وsitemap وCanonical والروابط اليتيمة ووسوم Open Graph / Twitter.",
+        "en": "Robots, sitemap, canonical, orphan-page, and Open Graph / Twitter meta verification."
+      },
+      {
+        "ar": "رصد قفزات التخطيط CLS وأسباب Forced Reflow وإهدار حجم الصور على الجوال.",
+        "en": "Pinpointing CLS shifts, forced reflows, and oversized mobile image payloads."
+      },
+      {
+        "ar": "مراجعة البيانات المنظمة JSON-LD وتباين إمكانية الوصول WCAG AA للعربية RTL.",
+        "en": "JSON-LD Schema validation and WCAG AA contrast checks for Arabic RTL sites."
+      }
+    ],
+    "impact": {
+      "ar": "خطة إصلاح دقيقة ومرتّبة بالأولوية تناسب WordPress وBlogger والمواقع المخصّصة.",
+      "en": "Clear, prioritized remediation roadmap tailored for WordPress, Blogger, and custom web stacks."
+    },
+    "stack": ["Technical SEO", "Core Web Vitals", "Lighthouse", "DevTools", "Schema.org", "WCAG AA", "WordPress / Blogger"],
+    "year": "2026",
+    "metrics": [
+      { "label": { "ar": "المؤشرات المستهدفة", "en": "CWV Targets" }, "value": "LCP / CLS / INP" },
+      { "label": { "ar": "صيغة التقرير", "en": "Output" }, "value": "PDF + CSV" }
+    ]
+  },
+  {
+    "id": "uiux-brand-system",
+    "num": "07",
+    "category": "design",
+    "featured": true,
+    "typeBadge": { "ar": "نظام تصميم وهوية", "en": "Design System & UI/UX" },
+    "title": {
+      "ar": "هوية العلامة ونظام تصميم UI/UX متكامل (Figma)",
+      "en": "Brand Identity & Figma UI/UX Design System Showcase"
+    },
+    "shortDesc": {
+      "ar": "عرض متكامل يربط الشعار الهندسي ودليل الألوان والخطوط بمكتبة مكوّنات Figma ولوحة تحكم SaaS وشاشات جوال جاهزة للتنفيذ.",
+      "en": "Cohesive showcase connecting a grid-built geometric logo, color/type tokens, Figma components, a SaaS web dashboard, and mobile screens."
+    },
+    "cover": "./assets/portfolio/uiux-brand-showcase-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/uiux-brand-showcase-cover.jpg",
+        "caption": { "ar": "من الشعار إلى واجهة الويب والجوال", "en": "Logo to web & mobile UI showcase" }
+      },
+      {
+        "src": "./assets/portfolio/brand-identity-board.jpg",
+        "caption": { "ar": "شبكة إنشاء الشعار، التطبيقات، ولوحة الألوان (#0F2942 / #1B4965 / #C59D5F)", "en": "Construction grid, app icons, and color tokens" }
+      },
+      {
+        "src": "./assets/portfolio/uiux-screens-board.jpg",
+        "caption": { "ar": "مكتبة مكوّنات Figma ولوحة SaaS وشاشات الحجز والتحليلات", "en": "Figma component library, SaaS dashboard & mobile screens" }
+      }
+    ],
+    "problem": {
+      "ar": "تتعثر مشاريع كثيرة بسبب الفجوة بين مصمم الشعار ومصمم الواجهات والمبرمج، فينتج تصميم جميل لا يراعي قيود Flutter أو React أو اتجاه RTL العربي.",
+      "en": "Projects often stall between branding, UI design, and development when mockups ignore real Flutter/React constraints or Arabic RTL spacing."
+    },
+    "solution": {
+      "ar": "توحيد الهوية البصرية ونظام التصميم وتفكير التنفيذ تحت سقف واحد: شعار هندسي متوازن، دليل ألوان وخطوط واضح، ومكوّنات Figma قابلة لإعادة الاستخدام.",
+      "en": "Unified brand identity, design tokens, and engineering handoff into reusable Figma components aligned with Flutter and React implementations."
+    },
+    "highlights": [
+      {
+        "ar": "شعار هندسي على شبكة إنشاء مع أيقونات تطبيق فاتحة وغامقة وتطبيقات مطبوعات.",
+        "en": "Construction-grid geometric mark with light/dark app icons and stationery previews."
+      },
+      {
+        "ar": "دليل ألوان متوازن (#0F2942، تركوازي #1B4965، ذهبي #C59D5F) مع تباين مريح.",
+        "en": "Balanced palette (#0F2942, #1B4965, #C59D5F) designed for crisp readability."
+      },
+      {
+        "ar": "مكتبة مكوّنات Figma (أزرار، حقول، مفاتيح، شارات حالة) + لوحة SaaS + شاشات حجز للجوال.",
+        "en": "Reusable Figma components (buttons, inputs, toggles, badges) plus SaaS & mobile booking screens."
+      }
+    ],
+    "impact": {
+      "ar": "تقليل زمن التسليم بين التصميم والبرمجة وضمان اتساق الهوية عبر كل شاشات المنتج.",
+      "en": "Shortens design-to-code handoff while preserving strict visual consistency across platforms."
+    },
+    "stack": ["Figma", "Design Systems", "UI/UX", "Brand Identity", "Arabic RTL", "Wireframing"],
+    "year": "2026",
+    "metrics": [
+      { "label": { "ar": "اللوحات", "en": "Boards" }, "value": "3 Boards" },
+      { "label": { "ar": "المواءمة", "en": "Handoff" }, "value": "Flutter / React" }
+    ]
+  },
+  {
+    "id": "logo-collection",
+    "num": "08",
+    "category": "design",
+    "featured": false,
+    "typeBadge": { "ar": "مجموعة شعارات هندسية", "en": "Logo Design Collection" },
+    "title": {
+      "ar": "مجموعة نماذج تصميم شعارات هندسية وهويات بصرية",
+      "en": "Minimal Geometric Logo Design Collection"
+    },
+    "shortDesc": {
+      "ar": "تشكيلة اتجاهات شعارات هندسية بسيطة ومتنوعة (رموز معمارية، مونوغرامات، وعلامات تجارية قابلة للتوسع) جاهزة كملفات SVG/AI/PNG.",
+      "en": "Curated set of minimal geometric marks, architectural symbols, and scalable monograms designed for crisp digital and print use."
+    },
+    "cover": "./assets/portfolio/logo-design-portfolio-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/logo-design-portfolio-cover.jpg",
+        "caption": { "ar": "تشكيلة 6 نماذج شعارات هندسية متنوعة", "en": "6-mark minimal geometric logo showcase" }
+      },
+      {
+        "src": "./assets/portfolio/logo-directions-concepts-board.jpg",
+        "caption": { "ar": "استكشاف 4 اتجاهات بصرية ومفاهيم شعارات مختلفة", "en": "4 distinct brand-mark concept directions" }
+      }
+    ],
+    "problem": {
+      "ar": "العلامات التجارية الناشئة تحتاج شعارات نظيفة ومميزة تحافظ على وضوحها في أيقونة التطبيق الصغيرة تماماً كما في المطبوعات الكبيرة.",
+      "en": "Emerging brands need distinctive, uncluttered marks that stay legible from a tiny mobile app icon up to large-format print."
+    },
+    "solution": {
+      "ar": "تصميم رموز هندسية مبنية على نسب رياضية بسيطة وألوان متزنة قابلة للتطبيق بالنسخ الفاتحة والغامقة وأحادية اللون.",
+      "en": "Crafted clean geometric marks on balanced proportions that work cleanly in light, dark, and monochrome variants."
+    },
+    "highlights": [
+      {
+        "ar": "تنوع في الأساليب الهندسية يناسب التقنية، العقارات، التعليم، والاستشارات.",
+        "en": "Versatile geometric directions suited for tech, real estate, education, and consulting."
+      },
+      {
+        "ar": "تقديم اتجاهات مفاهيمية متعددة قبل التطوير النهائي وتسليم الملفات المصدرية.",
+        "en": "Multiple concept directions followed by refinement and clean vector deliverables."
+      }
+    ],
+    "impact": {
+      "ar": "هويات واضحة سهلة التذكّر وقابلة للاستخدام المباشر على الويب والجوال والمطبوعات.",
+      "en": "Memorable, versatile marks ready for immediate web, mobile, and print deployment."
+    },
+    "stack": ["Logo Design", "Brand Marks", "Geometric Grid", "SVG / Vector", "Visual Identity"],
+    "year": "2026",
+    "metrics": [
+      { "label": { "ar": "النماذج المعروضة", "en": "Concepts" }, "value": "10 Marks" },
+      { "label": { "ar": "الصيغ", "en": "Formats" }, "value": "SVG / PNG" }
+    ]
+  },
+  {
+    "id": "android-reminder",
+    "num": "09",
+    "category": "mobile",
+    "featured": false,
+    "typeBadge": { "ar": "تطبيق أندرويد مجدول", "en": "Android 10–16 App" },
+    "title": {
+      "ar": "تطبيق تذكيرات وجدولة ذكية لأندرويد",
+      "en": "Android Reminder & Smart Scheduling Application"
+    },
+    "shortDesc": {
+      "ar": "تطبيق Flutter موثوق للجدولة الزمنية الدقيقة (zonedSchedule) وقنوات إشعارات عالية الأولوية وحزم إصدار ABI split APKs.",
+      "en": "Reliable Flutter scheduler using zonedSchedule, high-priority notification channels, ABI split APKs, and verified restore flows."
+    },
+    "cover": "./assets/portfolio/android-reminder-cover.jpg",
+    "gallery": [
+      {
+        "src": "./assets/portfolio/android-reminder-cover.jpg",
+        "caption": { "ar": "معاينة تطبيق تذكيرات وجدولة Flutter لنظام أندرويد", "en": "Flutter Android scheduling & reminder app showcase" }
+      }
+    ],
+    "problem": {
+      "ar": "ضمان وصول التذكيرات في وقتها بدقة عبر إصدارات Android الحديثة (10–16) مع قيود البطارية وإعادة تشغيل الجهاز وحماية بيانات المستخدم عند التحديث أو إعادة التثبيت.",
+      "en": "Delivering exact-time notifications reliably across Android 10–16 despite battery restrictions, while preserving user data across reinstalls."
+    },
+    "solution": {
+      "ar": "تنفيذ جدولة زمنية واعية بالمنطقة الزمنية باستخدام zonedSchedule مع قناة إشعارات عالية الأولوية، ومنع التواريخ الماضية ضمن أفق جدولة موثّق لخمس سنوات، وفحص شامل للنسخ الاحتياطي والاستعادة.",
+      "en": "Implemented timezone-aware scheduling via zonedSchedule, high-priority channels, past-date guards over a 5-year horizon, and full backup/reinstall/restore validation."
+    },
+    "highlights": [
+      {
+        "ar": "دعم وتوافق كامل مع إصدارات Android 10 حتى 16.",
+        "en": "Tested compatibility across Android 10 through 16."
+      },
+      {
+        "ar": "تحسين حجم الإصدار عبر ABI split APKs.",
+        "en": "Smaller release downloads via ABI split APK packaging."
+      },
+      {
+        "ar": "تحقق عملي من الحفظ والنسخ الاحتياطي وإعادة التثبيت والاستعادة.",
+        "en": "End-to-end verification of save, backup, reinstall, and data restore."
+      }
+    ],
+    "impact": {
+      "ar": "ثبات عالٍ في وصول الإشعارات وسلامة كاملة لبيانات التذكير عند الترقية أو الاستعادة.",
+      "en": "Consistent notification reliability and intact user data across upgrades and restores."
+    },
+    "stack": ["Flutter", "Dart", "Android 10–16", "zonedSchedule", "Notifications", "ABI Split APKs"],
+    "year": "2025",
+    "metrics": [
+      { "label": { "ar": "التوافق", "en": "Android" }, "value": "10–16" },
+      { "label": { "ar": "أفق الجدولة", "en": "Horizon" }, "value": "5 Years" }
+    ]
+  }
+]

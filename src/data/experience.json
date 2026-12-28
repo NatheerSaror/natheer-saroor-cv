@@ -1,0 +1,105 @@
+{
+  "experience": [
+    {
+      "id": "tech-lead-freelance",
+      "role": {
+        "ar": "قائد فريق تطوير ومهندس برمجيات (عمل حر ومشاريع)",
+        "en": "Software Engineer & Tech Lead (Freelance & Project-Based)"
+      },
+      "org": {
+        "ar": "مستقل / قيادة فريق تطوير تقني صغير — عن بُعد",
+        "en": "Independent / Small Multidisciplinary Dev Team — Remote"
+      },
+      "period": {
+        "ar": "ديسمبر 2022 – الآن",
+        "en": "Dec 2022 – Present"
+      },
+      "location": {
+        "ar": "اليمن — عملاء عن بُعد",
+        "en": "Yemen — Remote Worldwide"
+      },
+      "highlights": [
+        {
+          "ar": "تصميم وتسليم أنظمة متكاملة تربط تطبيقات الجوال (Flutter) ولوحات إدارة الويب (React / Laravel) بصلاحيات RBAC وSSO وقواعد بيانات PostgreSQL / MySQL / SQLite.",
+          "en": "Architecting and shipping integrated systems combining Flutter mobile apps and React/Laravel admin panels with custom RBAC, SSO, and relational databases."
+        },
+        {
+          "ar": "قيادة وتنفيذ مشاريع بارزة مثل Tamkeen وFarm Manager & Blue Ledger وPMT Platform وتطبيق الجدولة الذكية لأندرويد، مع 141 اختباراً آلياً ناجحاً وتحليل ساكن نظيف (0/0).",
+          "en": "Led delivery of Tamkeen, Farm Manager & Blue Ledger, PMT Platform, and Android Reminder App — backed by 141 passing automated tests and 0/0 static analysis issues."
+        },
+        {
+          "ar": "العمل بنظام سبرنتات ومراحل واضحة باستخدام Git وتوثيق OpenAPI وتسليم تقارير تقدم واقعية.",
+          "en": "Managing milestones via Git workflows, OpenAPI specs, and clear sprint-based handover documentation."
+        }
+      ],
+      "tags": ["Flutter", "Laravel", "React", "TypeScript", "PostgreSQL", "RBAC", "Tech Lead"]
+    },
+    {
+      "id": "qa-uiux-lead",
+      "role": {
+        "ar": "مراجع كود ومهندس ضمان جودة (QA) ومنسق UI/UX",
+        "en": "QA Engineer, Code Auditor & UI/UX Coordinator"
+      },
+      "org": {
+        "ar": "استشارات وتدقيق تقني للمنتجات قبل الإطلاق",
+        "en": "Pre-Launch Technical Audits & Design Handoff"
+      },
+      "period": {
+        "ar": "2023 – الآن",
+        "en": "2023 – Present"
+      },
+      "location": {
+        "ar": "عن بُعد",
+        "en": "Remote"
+      },
+      "highlights": [
+        {
+          "ar": "إعداد تقارير تدقيق ما قبل الإطلاق (وظائف، تزامن، عزل صلاحيات RBAC، فحص أسرار gitleaks / osv-scanner، وأداء RTL على الجوال) مصنّفة من P0 إلى P3.",
+          "en": "Producing P0–P3 pre-launch audit reports covering functional flows, concurrency, RBAC isolation, secret/dependency scanning, and mobile RTL."
+        },
+        {
+          "ar": "تدقيق السيو التقني ومؤشرات Core Web Vitals (LCP / CLS / INP) وإمكانية الوصول WCAG AA لمواقع WordPress وBlogger والمواقع المخصّصة.",
+          "en": "Running technical SEO, Core Web Vitals (LCP/CLS/INP), and WCAG AA accessibility audits across WordPress, Blogger, and custom sites."
+        },
+        {
+          "ar": "بناء أنظمة تصميم ومكتبات مكوّنات Figma وهويات بصرية وشعارات هندسية متوافقة مباشرة مع قيود Flutter وReact.",
+          "en": "Creating Figma design systems, component libraries, and minimal geometric brand marks tailored for Flutter and React implementation."
+        }
+      ],
+      "tags": ["QA Testing", "Security Audit", "Technical SEO", "Core Web Vitals", "Figma", "Brand Identity"]
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "ar": "بكالوريوس هندسة البرمجيات",
+        "en": "B.Sc. in Software Engineering"
+      },
+      "institution": {
+        "ar": "جامعة العلوم والتكنولوجيا — فرع صنعاء",
+        "en": "University of Science and Technology (UST) — Sana'a Branch"
+      },
+      "status": {
+        "ar": "السنة الرابعة (طالب جامعي)",
+        "en": "Undergraduate — 4th Year"
+      },
+      "details": {
+        "ar": "تركيز أكاديمي وتطبيقي على هندسة البرمجيات، المعمارية، قواعد البيانات العلائقية، هندسة المتطلبات، ضمان الجودة، وتسليم الأنظمة دورة كاملة.",
+        "en": "Focused on software architecture, relational databases, requirements engineering, quality assurance, and full-cycle system delivery."
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "title": {
+        "ar": "اختبار أساسيات العمل عن بُعد (نتيجة 100%)",
+        "en": "Remote Work Fundamentals Assessment (100%)"
+      },
+      "issuer": {
+        "ar": "منصة خبرة — حسوب (Khbra)",
+        "en": "Khbra — Hsoub"
+      },
+      "year": "2026"
+    }
+  ]
+}

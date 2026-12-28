@@ -1,0 +1,113 @@
+{
+  "pillars": [
+    {
+      "id": "mobile",
+      "num": "01",
+      "icon": "smartphone",
+      "title": {
+        "ar": "تطوير الجوال والمنصات المتعددة",
+        "en": "Mobile & Cross-Platform Development"
+      },
+      "summary": {
+        "ar": "بنية تعمل أولاً دون إنترنت (local-first)، مزامنة، إشعارات مجدولة زمنياً، قفل حيوي، حزم ABI split APKs، وواجهات عربية RTL متعددة الثيمات.",
+        "en": "Local-first architecture, offline sync, zoned notifications, biometric lock, ABI split APKs, and Arabic RTL multi-theme UIs."
+      },
+      "items": ["Flutter", "Dart", "Provider", "Android (10–16)", "iOS Ready", "Offline-First", "Arabic RTL"]
+    },
+    {
+      "id": "fullstack",
+      "num": "02",
+      "icon": "layers",
+      "title": {
+        "ar": "هندسة الويب المتكاملة والباك-إند",
+        "en": "Full-Stack Web & Backend Engineering"
+      },
+      "summary": {
+        "ar": "تطوير واجهات حديثة ولوحات إدارة وخوادم معاملاتية موثّقة بـ OpenAPI/Swagger مع دعم الأنظمة القديمة والحديثة.",
+        "en": "Modern web portals, admin dashboards, and transactional REST APIs documented with OpenAPI/Swagger — legacy and modern stacks."
+      },
+      "items": ["PHP 8.x", "Laravel (11–13)", "React (18/19)", "TypeScript", "Vite", "Node.js", "Python", "REST / OpenAPI", "SSO / Webhooks"]
+    },
+    {
+      "id": "databases",
+      "num": "03",
+      "icon": "database",
+      "title": {
+        "ar": "الأنظمة المتكاملة والصلاحيات وقواعد البيانات",
+        "en": "Integrated Systems, RBAC & Databases"
+      },
+      "summary": {
+        "ar": "لوحات إدارة متعددة الأدوار، صلاحيات RBAC دقيقة، سجلات تدقيق، نمذجة علائقية، ترحيلات مرقّمة، ومعاملات آمنة.",
+        "en": "Multi-role admin panels, granular RBAC, audit logs, relational modeling, versioned migrations, and ACID transactions."
+      },
+      "items": ["RBAC", "Audit Logs", "PostgreSQL", "MySQL", "SQLite", "Supabase", "Firebase", "Migrations"]
+    },
+    {
+      "id": "qa",
+      "num": "04",
+      "icon": "shield",
+      "title": {
+        "ar": "الاختبار والتدقيق والأمان والسيو التقني",
+        "en": "QA, Security Audits & Technical SEO"
+      },
+      "summary": {
+        "ar": "اختبارات آلية (وحدة، ودجات، تكامل)، تحليل ساكن، فحص أسرار وثغرات، تدقيق تزامن، وتقارير SEO وCore Web Vitals.",
+        "en": "Automated unit/widget/integration tests, static analysis, secret/CVE scanning, concurrency checks, and Core Web Vitals SEO audits."
+      },
+      "items": ["PHPUnit", "Flutter Test", "Playwright", "gitleaks", "osv-scanner", "Lighthouse", "Core Web Vitals", "WCAG AA"]
+    },
+    {
+      "id": "design",
+      "num": "05",
+      "icon": "palette",
+      "title": {
+        "ar": "تجربة المستخدم وFigma وهوية العلامة",
+        "en": "UI/UX, Figma & Brand Identity"
+      },
+      "summary": {
+        "ar": "أنظمة تصميم ومكتبات مكوّنات في Figma، تخطيطات عربية RTL متجاوبة، مسارات مستخدم، وشعارات هندسية بسيطة ودليل هوية.",
+        "en": "Figma design systems, component libraries, responsive Arabic RTL flows, wireframing, and minimal geometric logo identity."
+      },
+      "items": ["Figma", "Design Systems", "Wireframing", "RTL Layouts", "Logo Design", "Brand Guide", "SVG / PNG"]
+    },
+    {
+      "id": "delivery",
+      "num": "06",
+      "icon": "compass",
+      "title": {
+        "ar": "تحليل المنتج وتسليم المشاريع",
+        "en": "Product Analysis & Delivery"
+      },
+      "summary": {
+        "ar": "تحليل المتطلبات، قصص المستخدم، مخططات UML/ERD، منطق العملات المتعددة، تقارير PDF/Excel/CSV عربية، وإدارة سبرنتات Agile.",
+        "en": "Requirements engineering, user stories, UML/ERD diagrams, multi-currency logic, Arabic PDF/Excel/CSV exports, and Agile sprints."
+      },
+      "items": ["Requirements", "UML / ERD", "Multi-Currency", "PDF / Excel / CSV", "Agile Sprints", "Git", "Handover Docs"]
+    }
+  ],
+  "coreTags": [
+    "Flutter / Dart",
+    "Laravel / PHP",
+    "React / TypeScript",
+    "Node.js / Python",
+    "PostgreSQL / MySQL",
+    "SQLite Offline-First",
+    "Firebase / Supabase",
+    "RBAC & REST APIs",
+    "QA & Security Audit",
+    "Technical SEO / CWV",
+    "Figma UI/UX",
+    "Logo & Brand Identity"
+  ],
+  "dataScienceExposure": ["NumPy", "Pandas", "Scikit-learn", "Matplotlib"],
+  "languagesList": [
+    {
+      "name": { "ar": "العربية", "en": "Arabic" },
+      "level": { "ar": "لغة أم — كتابة وتصميم RTL احترافي", "en": "Native — Professional RTL Copy & Design" }
+    },
+    {
+      "name": { "ar": "الإنجليزية", "en": "English" },
+      "level": { "ar": "تقنية واحترافية (توثيق وتواصل ومشاريع)", "en": "Technical & Professional" }
+    }
+  ]
+}

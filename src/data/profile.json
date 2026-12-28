@@ -1,0 +1,179 @@
+{
+  "name": {
+    "ar": "نذير سرور",
+    "en": "Natheer Saroor"
+  },
+  "monogram": "ن",
+  "title": {
+    "ar": "مهندس برمجيات وقائد فني",
+    "en": "Software Engineer & Tech Lead"
+  },
+  "roleLine": {
+    "ar": "Full-Stack Systems · Flutter · Laravel · React · RBAC · QA & UI/UX",
+    "en": "Full-Stack Systems · Flutter · Laravel · React · RBAC · QA & UI/UX"
+  },
+  "year": "2026",
+  "availability": {
+    "ar": "متاح للعمل عن بُعد ومشاريع جديدة",
+    "en": "Available for Remote Work & New Projects"
+  },
+  "tagline": {
+    "ar": "أبني أنظمة رقمية كاملة — من تطبيق الجوال إلى لوحة الإدارة وصلاحياتها — وأسلّمها مُختبرة وموثّقة وجاهزة للإطلاق.",
+    "en": "I build complete digital systems — from mobile apps to multi-role admin dashboards with custom RBAC — delivered tested, documented, and launch-ready."
+  },
+  "location": {
+    "ar": "اليمن — عن بُعد حول العالم",
+    "en": "Yemen — Remote Worldwide"
+  },
+  "languages": {
+    "ar": "العربية (لغة أم) · الإنجليزية (تقني واحترافي)",
+    "en": "Arabic (Native) · English (Technical & Professional)"
+  },
+  "engagementSummary": {
+    "ar": "مشاريع كاملة · تطوير MVP · ترقية أنظمة · تدقيق QA وأمان وسيو",
+    "en": "Full Systems · MVPs · Upgrades · QA, Security & SEO Audits"
+  },
+  "email": "alsrwrndhyr@gmail.com",
+  "phone": "+967777499229",
+  "phoneDisplay": "+967 777 499 229",
+  "whatsappUrl": "https://wa.me/967777499229",
+  "resumePdf": "./Natheer-Saroor-CV.pdf",
+  "heroMeta": [
+    {
+      "label": { "ar": "الدور", "en": "Role" },
+      "value": { "ar": "مهندس برمجيات وقائد فني", "en": "Software Engineer & Tech Lead" }
+    },
+    {
+      "label": { "ar": "الخبرة", "en": "Experience" },
+      "value": { "ar": "4+ سنوات (منذ ديسمبر 2022)", "en": "4+ Years (Since Dec 2022)" }
+    },
+    {
+      "label": { "ar": "التخصص", "en": "Focus" },
+      "value": { "ar": "Full-Stack · App + Admin + RBAC", "en": "Full-Stack · App + Admin + RBAC" },
+      "ltr": true
+    },
+    {
+      "label": { "ar": "الموقع", "en": "Location" },
+      "value": { "ar": "اليمن — عن بُعد حول العالم", "en": "Yemen — Remote Worldwide" }
+    },
+    {
+      "label": { "ar": "اللغات", "en": "Languages" },
+      "value": { "ar": "العربية (أصلي) · الإنجليزية (تقني)", "en": "Arabic (Native) · English (Technical)" }
+    },
+    {
+      "label": { "ar": "نمط العمل", "en": "Work Mode" },
+      "value": { "ar": "قائد فردي أو مع فريق تقني صغير", "en": "Individual Lead or Small Delivery Team" }
+    }
+  ],
+  "stats": [
+    {
+      "value": "4+",
+      "label": { "ar": "سنوات خبرة عملية", "en": "Years Hands-On Delivery" },
+      "hint": { "ar": "مشاريع حقيقية منذ 2022", "en": "Project-based since 2022" }
+    },
+    {
+      "value": "141",
+      "label": { "ar": "اختبار آلي ناجح", "en": "Passing Automated Tests" },
+      "hint": { "ar": "حزمة Farm Manager / Blue Ledger", "en": "Farm Manager / Blue Ledger suite" }
+    },
+    {
+      "value": "0 / 0",
+      "label": { "ar": "أخطاء / تحذيرات التحليل الساكن", "en": "Static Analysis Errors / Warnings" },
+      "hint": { "ar": "جاهزية إنتاج موثّقة", "en": "Verified clean build" }
+    },
+    {
+      "value": "9",
+      "label": { "ar": "نماذج وأعمال موثّقة", "en": "Documented Portfolio Works" },
+      "hint": { "ar": "تطبيقات، أنظمة، تدقيق، UI/UX", "en": "Apps, Systems, Audits & UI/UX" }
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      {
+        "ar": "مهندس برمجيات وقائد فني بخبرة عملية تتجاوز 4 سنوات مبنية على مشاريع حقيقية، أقود فريقاً تقنياً صغيراً متعدد التخصصات يجمع بين تطوير تطبيقات الجوال والويب، تصميم UI/UX وهوية العلامة، ومراجعة الكود واختبار الجودة.",
+        "en": "I'm a Software Engineer and Tech Lead with 4+ years of hands-on, project-based experience leading a small multidisciplinary team spanning mobile and web engineering, UI/UX and brand design, code auditing, and automated QA."
+      },
+      {
+        "ar": "أركز على بناء أنظمة رقمية متكاملة جاهزة للإنتاج تربط بين تطبيقات المستخدم النهائي ولوحات إدارة متعددة الأدوار بصلاحيات مخصّصة (RBAC) وتسجيل دخول موحّد (SSO)، مدعومة بواجهات REST موثّقة بـ OpenAPI وقواعد بيانات علائقية موثوقة. وأنفّذ أيضاً مهام التدقيق قبل الإطلاق (QA والأمان والسيو التقني وCore Web Vitals) وترقية الأنظمة القائمة — مع تسليم برمجيات عربية RTL وإنجليزية واضحة وسهلة الصيانة.",
+        "en": "I specialize in complete, production-ready digital systems that pair end-user apps with multi-role admin dashboards (custom RBAC & SSO), backed by OpenAPI-documented REST APIs and resilient relational databases. I also handle pre-launch QA, security, and technical SEO/Core Web Vitals audits as well as legacy system upgrades — delivering maintainable Arabic RTL and English software."
+      }
+    ],
+    "focusAreas": [
+      { "ar": "أنظمة متكاملة: تطبيق + لوحة إدارة + RBAC", "en": "Integrated Systems: App + Admin Panel + RBAC" },
+      { "ar": "باك-إند معاملاتي وواجهات REST موثّقة", "en": "Transactional Backends & Documented REST APIs" },
+      { "ar": "اختبار آلي وتحليل ساكن وتدقيق أمان وسيو", "en": "Automated Testing, Security & Technical SEO Audits" },
+      { "ar": "أنظمة تصميم Figma وهوية بصرية وشعارات", "en": "Figma Design Systems & Minimal Brand Identity" },
+      { "ar": "دعم كامل للعربية RTL والإنجليزية", "en": "Full Arabic RTL & English Mixed-Bidi Support" }
+    ]
+  },
+  "capabilities": [
+    {
+      "title": {
+        "ar": "أنظمة متكاملة من البداية حتى الإطلاق",
+        "en": "End-to-End Integrated Systems"
+      },
+      "description": {
+        "ar": "تصميم وتطوير منظومات مخصّصة تناسب طبيعة المشروع دون تعقيد زائد، مع جاهزية كاملة للصيانة والتوسع.",
+        "en": "Tailored combinations designed for real operational reliability, maintainability, and clean growth."
+      },
+      "bullets": [
+        { "ar": "تطبيق جوال + بوابة ويب + لوحة إدارة متعددة الأدوار بتسلسل صلاحيات RBAC وSSO.", "en": "Mobile app + web portal + multi-role admin dashboard with granular RBAC & SSO." },
+        { "ar": "باك-إند معاملاتي يمنع الحجوزات المزدوجة والخصومات المكررة وحالات التزامن، مع سجلات تدقيق.", "en": "Transactional backends preventing double-bookings, duplicate charges, and race conditions." },
+        { "ar": "دعم الأنظمة القديمة والحديثة: صيانة PHP/HTML/JS/MySQL أو بناء جديد بـ Laravel وReact وFlutter.", "en": "Legacy & modern stacks: maintain PHP/MySQL systems or build fresh with Laravel, React & Flutter." }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تدقيق الجودة والإنقاذ والتسليم المنظّم",
+        "en": "Quality Audits, Rescue & Handover"
+      },
+      "description": {
+        "ar": "تحويل المشاريع المتعثرة أو قبل الإطلاق إلى نسخ مستقرة ومُختبرة بتقارير أولويات واضحة وقابلة للتنفيذ.",
+        "en": "Turning pre-launch or struggling builds into stable releases backed by prioritized, reproducible evidence."
+      },
+      "bullets": [
+        { "ar": "تقارير تدقيق QA وأمان وسيو تقني مرتّبة (P0 → P3) مع خطوات إعادة الإنتاج وإعادة الاختبار.", "en": "Prioritized QA, security & SEO reports (P0–P3) with reproduction steps and re-test verification." },
+        { "ar": "استمرارية من الهوية والشعار ونماذج Figma مباشرةً إلى كود إنتاج نظيف ومُختبر.", "en": "Seamless continuity from logo, brand identity & Figma prototypes straight into tested production code." },
+        { "ar": "إدارة مراحل واضحة عبر Git وتوثيق تشغيلي مختصر يسهّل على فريقك الاستمرار بعد التسليم.", "en": "Clear milestones, Git version control, and concise operational documentation for smooth handover." }
+      ]
+    }
+  ],
+  "processSteps": [
+    {
+      "step": "01",
+      "title": { "ar": "الفهم وتحليل النطاق", "en": "Discovery & Scope" },
+      "description": {
+        "ar": "مراجعة المتطلبات، تحديد ما داخل وخارج النطاق، ورسم تدفقات المستخدم ومخططات UML/ERD قبل أول سطر كود.",
+        "en": "Reviewing requirements, defining in/out-of-scope, and mapping user flows and UML/ERD models before coding."
+      }
+    },
+    {
+      "step": "02",
+      "title": { "ar": "التصميم والمعمارية", "en": "Architecture & UI/UX" },
+      "description": {
+        "ar": "إعداد مكتبة مكوّنات Figma متجاوبة RTL/LTR وتصميم مخطط قاعدة البيانات والصلاحيات وعقود OpenAPI.",
+        "en": "Building responsive RTL/LTR Figma components alongside relational schemas, RBAC rules, and OpenAPI contracts."
+      }
+    },
+    {
+      "step": "03",
+      "title": { "ar": "التطوير المرحلي", "en": "Milestone Build" },
+      "description": {
+        "ar": "تنفيذ نظيف على سبرنتات ومراحل واضحة عبر فروع Git مع عروض تقدم عملية وشفافة.",
+        "en": "Clean sprint-based implementation on Git branches with practical, transparent progress checkpoints."
+      }
+    },
+    {
+      "step": "04",
+      "title": { "ar": "الاختبار والتسليم", "en": "QA & Clean Handover" },
+      "description": {
+        "ar": "اختبارات آلية وتحليل ساكن وفحص أمان وتباين، ثم تسليم الكود المصدري والتوثيق التشغيلي جاهزاً للإطلاق.",
+        "en": "Automated tests, static analysis, security & accessibility checks, followed by clean source and handover docs."
+      }
+    }
+  ],
+  "engagementScope": {
+    "ar": "متاح للعمل عن بُعد (مشاريع مستقلة أو دوام جزئي)، بناء المنتجات الكاملة وMVP، ترقية الأنظمة القائمة، حزم UI/UX والهوية البصرية، تدقيق الكود والأمان والسيو، واختبار ما قبل الإطلاق — كقائد فردي أو بدعم فريق تقني صغير حسب حجم المشروع.",
+    "en": "Available for remote engineering (freelance or part-time), full-cycle product builds, MVP delivery, existing-system upgrades, UI/UX & branding packages, code/security/SEO audits, and pre-launch QA — individually or with a small delivery team based on scope."
+  }
+}

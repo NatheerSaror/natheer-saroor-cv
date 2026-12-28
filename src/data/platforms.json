@@ -1,0 +1,119 @@
+[
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "nameAr": "لينكدإن",
+    "status": "active",
+    "badge": { "ar": "ملف مهني مفعّل", "en": "Active Profile" },
+    "summary": {
+      "ar": "الخبرات، المشاريع، والمنشورات الهندسية باللغة الإنجليزية.",
+      "en": "Experience, shipped projects, and engineering posts."
+    },
+    "url": "https://www.linkedin.com/in/natheer-saroor-378489458/",
+    "accent": "#0A66C2"
+  },
+  {
+    "id": "mostaql",
+    "name": "Mostaql",
+    "nameAr": "مستقل",
+    "status": "active",
+    "badge": { "ar": "8 أعمال في المعرض", "en": "8 Live Portfolio Works" },
+    "summary": {
+      "ar": "تنفيذ المشاريع البرمجية العربية الكاملة وتقارير الفحص والتصميم.",
+      "en": "Arabic freelance projects covering full builds, audits & UI/UX."
+    },
+    "url": "",
+    "accent": "#2386C8"
+  },
+  {
+    "id": "nafezly",
+    "name": "Nafezly",
+    "nameAr": "نفذلي",
+    "status": "active",
+    "badge": { "ar": "موثّق · 8 أعمال · 7 خدمات", "en": "Verified · 8 Works · 7 Services" },
+    "summary": {
+      "ar": "حساب موثّق الهوية مع 7 خدمات جاهزة ومعرض أعمال مكتمل.",
+      "en": "ID-verified account with 7 published services and 8 portfolio items."
+    },
+    "url": "",
+    "accent": "#0D9488"
+  },
+  {
+    "id": "ureed",
+    "name": "Ureed",
+    "nameAr": "أُريد",
+    "status": "active",
+    "badge": { "ar": "5 خدمات منشورة", "en": "5 Published Services" },
+    "summary": {
+      "ar": "تقديم خدمات البرمجة واختبار الجودة وتصميم الواجهات باللغتين.",
+      "en": "Bilingual engineering, QA testing, and UI/UX services."
+    },
+    "url": "https://app.ureed.com/profile/alsrwrndhyr",
+    "accent": "#1B4965"
+  },
+  {
+    "id": "freelancer",
+    "name": "Freelancer.com",
+    "nameAr": "فريلانسر",
+    "status": "active",
+    "badge": { "ar": "موثّق · 5 أعمال", "en": "Verified · 5 Works" },
+    "summary": {
+      "ar": "@NatheerSaroor — مشاريع التطوير العالمية وFlutter وLaravel.",
+      "en": "@NatheerSaroor — Global Flutter, Laravel, React & QA projects."
+    },
+    "url": "https://www.freelancer.com/u/NatheerSaroor",
+    "accent": "#29B2FE"
+  },
+  {
+    "id": "baaeed",
+    "name": "Baaeed",
+    "nameAr": "بعيد",
+    "status": "active",
+    "badge": { "ar": "ظاهر في البحث", "en": "Live & Searchable" },
+    "summary": {
+      "ar": "فرص العمل عن بُعد بدوام جزئي في هندسة البرمجيات والجودة.",
+      "en": "Remote part-time software engineering and QA roles."
+    },
+    "url": "https://baaeed.com/u/NtheerSaroor",
+    "accent": "#0F766E"
+  },
+  {
+    "id": "contra",
+    "name": "Contra",
+    "nameAr": "كونترا",
+    "status": "active",
+    "badge": { "ar": "5 أعمال · 3 خدمات", "en": "5 Works · 3 Services" },
+    "summary": {
+      "ar": "خدمات تطوير وتصميم مستقلة للعملاء العالميين.",
+      "en": "Commission-free engineering & design showcase for global clients."
+    },
+    "url": "https://contra.com/w/nthyr_alsrwr_bmavmkmq/home",
+    "accent": "#6366F1"
+  },
+  {
+    "id": "khamsat",
+    "name": "Khamsat",
+    "nameAr": "خمسات",
+    "status": "building",
+    "badge": { "ar": "قيد الاستكمال", "en": "Finishing Onboarding" },
+    "summary": {
+      "ar": "منصة الخدمات المصغّرة — يجري استكمال التحقق لإطلاق باقة الخدمات.",
+      "en": "Micro-services storefront — finalizing verification to publish 7 services."
+    },
+    "url": "https://khamsat.com/user/design_logos",
+    "accent": "#D97706"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "nameAr": "قيت هب",
+    "status": "ready",
+    "badge": { "ar": "أضف الرابط بعد الرفع", "en": "Add URL After Push" },
+    "summary": {
+      "ar": "مستودعات مفتوحة ومصدر هذا الموقع القابل للتحديث عبر Git.",
+      "en": "Source code & live data-driven repository for this CV site."
+    },
+    "url": "",
+    "accent": "#1E293B"
+  }
+]
