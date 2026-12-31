@@ -130,34 +130,44 @@ export function Hero({ profile, lang }: HeroProps) {
             </div>
 
             {/* Quick Copy Email */}
-            <div className="no-print mt-5 flex flex-wrap items-center gap-3 text-sm">
-              <a
-                href={`mailto:${profile.email}`}
-                className="ltr-isolate font-mono-tech font-medium underline decoration-dotted underline-offset-4"
-                style={{ color: 'var(--ink-secondary)' }}
-              >
-                {profile.email}
-              </a>
-              <button
-                type="button"
-                onClick={handleCopyEmail}
-                className="inline-flex cursor-pointer items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-semibold transition-colors"
-                style={{
-                  borderColor: 'var(--border)',
-                  backgroundColor: 'var(--bg-elevated)',
-                  color: copied ? 'var(--success)' : 'var(--ink-muted)',
-                }}
-                aria-label={lang === 'ar' ? 'نسخ البريد الإلكتروني' : 'Copy email address'}
-              >
-                {copied ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
-                <span>{copied ? (lang === 'ar' ? 'تم النسخ' : 'Copied') : (lang === 'ar' ? 'نسخ' : 'Copy')}</span>
-              </button>
-            </div>
+            {profile.email && (
+              <div className="no-print mt-5 flex flex-wrap items-center gap-3 text-sm">
+                <a
+                  href={`mailto:${profile.email}`}
+                  className="ltr-isolate font-mono-tech font-medium underline decoration-dotted underline-offset-4"
+                  style={{ color: 'var(--ink-secondary)' }}
+                >
+                  {profile.email}
+                </a>
+                <button
+                  type="button"
+                  onClick={handleCopyEmail}
+                  className="inline-flex cursor-pointer items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-semibold transition-colors"
+                  style={{
+                    borderColor: 'var(--border)',
+                    backgroundColor: 'var(--bg-elevated)',
+                    color: copied ? 'var(--success)' : 'var(--ink-muted)',
+                  }}
+                  aria-label={lang === 'ar' ? 'نسخ البريد الإلكتروني' : 'Copy email address'}
+                >
+                  {copied ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
+                  <span>{copied ? (lang === 'ar' ? 'تم النسخ' : 'Copied') : (lang === 'ar' ? 'نسخ' : 'Copy')}</span>
+                </button>
+              </div>
+            )}
 
             {/* Print-only direct contact */}
             <p className="print-only mt-4 text-xs font-medium text-slate-700">
-              <span className="ltr-isolate">{profile.email}</span> ·{' '}
-              <span className="ltr-isolate">{profile.phoneDisplay}</span> ·{' '}
+              {profile.email && (
+                <>
+                  <span className="ltr-isolate">{profile.email}</span> ·{' '}
+                </>
+              )}
+              {profile.phoneDisplay && (
+                <>
+                  <span className="ltr-isolate">{profile.phoneDisplay}</span> ·{' '}
+                </>
+              )}
               {profile.location[lang]}
             </p>
           </div>

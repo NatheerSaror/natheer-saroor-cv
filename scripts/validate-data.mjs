@@ -44,7 +44,6 @@ const platforms = readJson('platforms.json');
 if (profile) {
   assertPublicAsset(profile.resumePdf, 'profile.resumePdf');
   if (!profile.name?.ar || !profile.name?.en) errors.push('profile.name must have ar and en');
-  if (!profile.email) errors.push('profile.email is required');
 }
 
 if (Array.isArray(projects)) {

@@ -33,10 +33,10 @@
     "ar": "مشاريع كاملة · تطوير MVP · ترقية أنظمة · تدقيق QA وأمان وسيو",
     "en": "Full Systems · MVPs · Upgrades · QA, Security & SEO Audits"
   },
-  "email": "alsrwrndhyr@gmail.com",
-  "phone": "+967777499229",
-  "phoneDisplay": "+967 777 499 229",
-  "whatsappUrl": "https://wa.me/967777499229",
+  "email": "",
+  "phone": "",
+  "phoneDisplay": "",
+  "whatsappUrl": "",
   "resumePdf": "./Natheer-Saroor-CV.pdf",
   "heroMeta": [
     {
@@ -62,7 +62,7 @@
     },
     {
       "label": { "ar": "نمط العمل", "en": "Work Mode" },
-      "value": { "ar": "قائد فردي أو مع فريق تقني صغير", "en": "Individual Lead or Small Delivery Team" }
+      "value": { "ar": "عمل فردي مستقل", "en": "Independent (Solo Developer)" }
     }
   ],
   "stats": [
@@ -90,8 +90,8 @@
   "about": {
     "paragraphs": [
       {
-        "ar": "مهندس برمجيات ومطوّر ومدير مشاريع تقنية بخبرة عملية تتجاوز 4 سنوات مبنية على مشاريع حقيقية، أقود فريقاً تقنياً صغيراً متعدد التخصصات يجمع بين تخطيط المشاريع وإدارتها، تطوير تطبيقات الجوال والويب، تصميم UI/UX وهوية العلامة، ومراجعة الكود واختبار الجودة.",
-        "en": "I'm a Software Engineer, Developer, and Technical Project Manager with 4+ years of hands-on, project-based experience leading a small multidisciplinary team across project planning and delivery, mobile and web engineering, UI/UX and brand design, code auditing, and automated QA."
+        "ar": "مهندس برمجيات ومطوّر ومدير مشاريع تقنية بخبرة عملية تتجاوز 4 سنوات مبنية على مشاريع حقيقية، أعمل بشكل مستقل في تخطيط المشاريع وإدارتها، تطوير تطبيقات الجوال والويب، تصميم UI/UX وهوية العلامة، ومراجعة الكود واختبار الجودة.",
+        "en": "I'm an independent Software Engineer, Developer, and Technical Project Manager with 4+ years of hands-on, project-based experience across project planning and delivery, mobile and web engineering, UI/UX and brand design, code auditing, and automated QA."
       },
       {
         "ar": "أركز على بناء أنظمة رقمية متكاملة جاهزة للإنتاج تربط بين تطبيقات المستخدم النهائي ولوحات إدارة متعددة الأدوار بصلاحيات مخصّصة (RBAC) وتسجيل دخول موحّد (SSO)، مدعومة بواجهات REST موثّقة بـ OpenAPI وقواعد بيانات علائقية موثوقة. وأنفّذ أيضاً مهام إدارة المشاريع التقنية (تحليل النطاق والمخاطر والسبرنتات)، والتدقيق قبل الإطلاق (QA والأمان والسيو التقني وCore Web Vitals)، وترقية الأنظمة القائمة — مع تسليم برمجيات عربية RTL وإنجليزية واضحة وسهلة الصيانة.",
@@ -174,7 +174,7 @@
     }
   ],
   "engagementScope": {
-    "ar": "متاح للعمل عن بُعد (مشاريع مستقلة أو دوام جزئي)، إدارة المشاريع التقنية وخطط الإطلاق، بناء المنتجات الكاملة وMVP، ترقية الأنظمة القائمة، حزم UI/UX والهوية البصرية، تدقيق الكود والأمان والسيو، واختبار ما قبل الإطلاق — كقائد فردي أو بدعم فريق تقني صغير حسب حجم المشروع.",
-    "en": "Available for remote engineering (freelance or part-time), technical project management & release planning, full-cycle product builds, MVP delivery, existing-system upgrades, UI/UX & branding packages, code/security/SEO audits, and pre-launch QA — individually or with a small delivery team based on scope."
+    "ar": "متاح للعمل عن بُعد (مشاريع مستقلة أو دوام جزئي)، إدارة المشاريع التقنية وخطط الإطلاق، بناء المنتجات الكاملة وMVP، ترقية الأنظمة القائمة، حزم UI/UX والهوية البصرية، تدقيق الكود والأمان والسيو، واختبار ما قبل الإطلاق.",
+    "en": "Available for remote engineering (freelance or part-time), technical project management & release planning, full-cycle product builds, MVP delivery, existing-system upgrades, UI/UX & branding packages, code/security/SEO audits, and pre-launch QA."
   }
 }
